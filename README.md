@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/fevziegeyurtsevenler-ai-agent-security-nedir-badge.png)](https://mseep.ai/app/fevziegeyurtsevenler-ai-agent-security-nedir)
+
 # AI Agent Security Nedir? Otonom Yapay Zekanın Güvenlik Sorunları
 
 **Yazar:** Fevzi Ege Yurtsevenler — Yapay Zeka Güvenliği Araştırmacısı, AltaySec Kurucusu  
