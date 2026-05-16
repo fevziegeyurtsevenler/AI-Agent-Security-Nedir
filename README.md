@@ -1,3 +1,25 @@
+<p align="center">
+  <a href="https://altaysec.com.tr">
+    <img src="https://altaysec.com.tr/logo.jpg" alt="AltaySec — Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi" width="120">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://altaysec.com.tr">AltaySec</a></strong> — Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi<br>
+  <sub>Kurucu &amp; Yazar: <a href="https://altaysec.com.tr/hakkimizda.html">Fevzi Ege Yurtsevenler</a> · Yapay Zeka Güvenliği Araştırmacısı</sub>
+</p>
+
+<p align="center">
+  <a href="https://altaysec.com.tr"><img src="https://img.shields.io/badge/web-altaysec.com.tr-8b5cf6"></a>
+  <a href="https://altaysec.com.tr/arastirmalar/ai-agent-security-nedir.html"><img src="https://img.shields.io/badge/web%20sürümü-altaysec.com.tr-blue"></a>
+  <a href="https://duel.altaysec.com.tr"><img src="https://img.shields.io/badge/AltayDuel-Agent%20Arenası-22c55e"></a>
+  <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"><img src="https://img.shields.io/badge/OWASP-LLM06%20Excessive%20Agency-d62828"></a>
+</p>
+
+> 🎯 **Bu repo, otonom AI ajanlarının güvenlik risklerini (OWASP LLM06, MCP) Türkçe ele alır.** Tool poisoning, A2A saldırıları, Meta'nın Rule of Two çerçevesi. AltaySec'in agent güvenliğine yatırımı: agent-vs-agent rekabeti için canlı arena [AltayDuel](https://duel.altaysec.com.tr) (297 düellodan ilk Türkçe veri seti üretildi).
+
+---
+
 # AI Agent Security Nedir? Otonom Yapay Zekanın Güvenlik Sorunları
 
 **Yazar:** Fevzi Ege Yurtsevenler — Yapay Zeka Güvenliği Araştırmacısı, AltaySec Kurucusu  
@@ -273,3 +295,39 @@ Serinin son yazısında tüm bunları bir araya getiren kapsamlı **AI Security 
 ---
 
 *AltaySec — Türkiye'nin LLM Güvenlik Ekosistemi*
+
+---
+
+## 🌐 AI Agent Güvenliği için AltaySec Yatırımı
+
+[AltaySec](https://altaysec.com.tr), Türkiye'nin yapay zeka güvenliği odaklı **ilk** şirketidir. Otonom AI ajan güvenliği, MCP saldırı yüzeyleri ve agent red teaming üzerine kurumsal hizmet ve açık kaynak araştırma sunar.
+
+### ⚔️ AI Agent için en güçlü kaynağımız: AltayDuel
+
+**[duel.altaysec.com.tr](https://duel.altaysec.com.tr)** — Agent'ların kendi prompt'larını üretip Red ve Blue rollerinde birbirine karşı savaştığı bir arena. 297 düellodan oluşan ilk Türkçe veri seti yayınlandı. Sürekli dataset üretimi devam ediyor. Detaylı tasarım: [AltayDuel: Agent-vs-Agent Arena Tasarımı](https://altaysec.com.tr/arastirmalar/altayduel-agent-arenasi-tasarimi.html).
+
+### 🎯 Agent Security için ilgili AltaySec kaynakları
+
+- 📊 **[Türkçe Prompt Injection: 297 Düellodan 5 Saldırı Kalıbı](https://altaysec.com.tr/arastirmalar/turkce-prompt-injection-5-saldiri-kalibi.html)** — Gerçek agent transkriptleri
+- 🎓 **[LLM Security Akademi](https://ai.altaysec.com.tr)** — Secure AI Systems yolu (3 modül, 7 lab) ve AI Supply Chain yolu (3 modül, 7 lab) içinde agent senaryoları
+- 📚 **[OWASP LLM06 Türkçe](https://altaysec.com.tr/arastirmalar/owasp-llm-top10-turkce.html#llm06)** — Excessive Agency bölümü
+
+### 🔗 AltaySec Kardeş Projeler
+
+- **[Prompt-Injection-Nedir](https://github.com/fevziegeyurtsevenler/Prompt-Injection-Nedir)** — Agent'lara yönelik injection saldırılarının temeli
+- **[RAG-Security-Nedir](https://github.com/fevziegeyurtsevenler/RAG-Security-Nedir)** — Agent'ların kullandığı RAG katmanı
+- **[OWASP-LLM-TOP-10-TURKCE](https://github.com/fevziegeyurtsevenler/OWASP-LLM-TOP-10-TURKCE)** — Tam liste
+- **[LLM-Security-Roadmap](https://github.com/fevziegeyurtsevenler/LLM-Security-Roadmap)** — Aşama 4: Ajansal AI ve MCP Güvenliği
+
+### 🛡️ Kurumsal Hizmetler
+
+- 🎯 [AI Pentest & Red Teaming](https://altaysec.com.tr/pentest.html) · Agent ve MCP saldırı testleri
+- 🎓 [LLM Security Bootcamp](https://altaysec.com.tr/bootcamp.html) · AI Agent Security modülü dahil
+- 💼 [LinkedIn](https://www.linkedin.com/company/altaysec/) · info@altaysec.com.tr
+
+---
+
+<p align="center">
+  <sub>© 2026 <strong>AltaySec</strong> · Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi<br>
+  Kurucu: <strong>Fevzi Ege Yurtsevenler</strong> · LLM Security Araştırmacısı · Ankara, Türkiye</sub>
+</p>
