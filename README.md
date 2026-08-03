@@ -1,4 +1,6 @@
 <p align="center">
+
+> 📌 **Kanonik sürüm:** Bu içeriğin güncel ve tam hâli **[altaysec.com.tr/arastirmalar/ai-agent-security-nedir](https://altaysec.com.tr/arastirmalar/ai-agent-security-nedir)** adresindedir. Depo, arşiv/uygulama amaçlıdır.
   <a href="https://altaysec.com.tr">
     <img src="https://altaysec.com.tr/logo.jpg" alt="AltaySec — Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi" width="120">
   </a>
@@ -331,3 +333,21 @@ Serinin son yazısında tüm bunları bir araya getiren kapsamlı **AI Security 
   <sub>© 2026 <strong>AltaySec</strong> · Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi<br>
   Kurucu: <strong>Fevzi Ege Yurtsevenler</strong> · LLM Security Araştırmacısı · Ankara, Türkiye</sub>
 </p>
+
+---
+
+## İlgili AltaySec Kaynakları
+
+- 📖 [AI Agent Security Nedir? Otonom Yapay Zekanın Güvenlik Sorunları](https://altaysec.com.tr/arastirmalar/ai-agent-security-nedir) — konunun derinlemesine Türkçe analizi
+- 🌐 [AltaySec Araştırmalar](https://altaysec.com.tr/arastirmalar/) — Türkçe yapay zekâ güvenliği yazıları
+
+## Atıf
+
+```bibtex
+@software{altaysec_ai_agent_security_nedir_2026,
+  author = {{AltaySec}},
+  title  = {AI-Agent-Security-Nedir},
+  year   = {2026},
+  url    = {https://github.com/fevziegeyurtsevenler/AI-Agent-Security-Nedir}
+}
+```
