@@ -351,3 +351,7 @@ Serinin son yazısında tüm bunları bir araya getiren kapsamlı **AI Security 
   url    = {https://github.com/fevziegeyurtsevenler/AI-Agent-Security-Nedir}
 }
 ```
+
+## Lisans
+
+Bu repo [CC BY 4.0](LICENSE) ile lisanslıdır.
