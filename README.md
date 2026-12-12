@@ -324,7 +324,6 @@ Serinin son yazısında tüm bunları bir araya getiren kapsamlı **AI Security 
 ### 🛡️ Kurumsal Hizmetler
 
 - 🎯 [AI Pentest & Red Teaming](https://altaysec.com.tr/pentest.html) · Agent ve MCP saldırı testleri
-- 🎓 [LLM Security Bootcamp](https://altaysec.com.tr/bootcamp.html) · AI Agent Security modülü dahil
 - 💼 [LinkedIn](https://www.linkedin.com/company/altaysec/) · info@altaysec.com.tr
 
 ---
